@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For My Favorite Girl</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="petal-field" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand-mark"></span>
+        <span>Always Bibi</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#letters">Letters</a>
+        <a href="#garden">Garden</a>
+        <a href="#memories">Memories</a>
+        <a href="#photos">Photos</a>
+        <a href="#surprise">Surprise</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <h1>For my bibi, who makes every day bloom.</h1>
+          <p>
+            A little pink garden made just for bibi, filled with flowers, soft
+            notes, and tiny reminders that you are loved more than ordinary
+            words can say.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#surprise">Open the surprise</a>
+            <a class="button ghost" href="#letters">Read a note</a>
+          </div>
+        </div>
+
+        <div class="bouquet-card" aria-label="Pink flower bouquet illustration">
+          <svg viewBox="0 0 520 520" role="img" aria-labelledby="bouquet-title">
+            <title id="bouquet-title">Pink flowers in a heart-shaped bouquet</title>
+            <defs>
+              <radialGradient id="petal" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#fff7fb" />
+                <stop offset="52%" stop-color="#f78cbe" />
+                <stop offset="100%" stop-color="#d94183" />
+              </radialGradient>
+              <linearGradient id="stem" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#77b983" />
+                <stop offset="100%" stop-color="#2f7c58" />
+              </linearGradient>
+            </defs>
+            <path
+              class="heart-glow"
+              d="M260 432C150 350 74 276 74 184c0-55 38-96 90-96 38 0 70 22 96 58 26-36 58-58 96-58 52 0 90 41 90 96 0 92-76 166-186 248Z"
+            />
+            <g class="stems">
+              <path d="M254 208c-28 74-38 142-30 214" />
+              <path d="M264 206c18 76 20 146 3 218" />
+              <path d="M270 206c48 68 69 133 64 199" />
+              <path d="M242 216c-60 62-87 122-84 179" />
+            </g>
+            <g class="leaves">
+              <path d="M213 335c-46-12-66-38-68-78 42 6 68 29 78 70Z" />
+              <path d="M301 330c46-15 74-45 84-92-52 3-83 31-94 84Z" />
+              <path d="M247 390c-40-1-66-18-82-51 38-7 67 7 89 42Z" />
+            </g>
+            <g class="flowers">
+              <g class="flower flower-a" transform="translate(175 178)">
+                <ellipse cx="0" cy="-34" rx="22" ry="38" />
+                <ellipse cx="31" cy="-10" rx="22" ry="38" transform="rotate(72)" />
+                <ellipse cx="20" cy="28" rx="22" ry="38" transform="rotate(144)" />
+                <ellipse cx="-20" cy="28" rx="22" ry="38" transform="rotate(216)" />
+                <ellipse cx="-31" cy="-10" rx="22" ry="38" transform="rotate(288)" />
+                <circle cx="0" cy="0" r="18" />
+              </g>
+              <g class="flower flower-b" transform="translate(275 144) scale(1.18)">
+                <ellipse cx="0" cy="-34" rx="22" ry="38" />
+                <ellipse cx="31" cy="-10" rx="22" ry="38" transform="rotate(72)" />
+                <ellipse cx="20" cy="28" rx="22" ry="38" transform="rotate(144)" />
+                <ellipse cx="-20" cy="28" rx="22" ry="38" transform="rotate(216)" />
+                <ellipse cx="-31" cy="-10" rx="22" ry="38" transform="rotate(288)" />
+                <circle cx="0" cy="0" r="18" />
+              </g>
+              <g class="flower flower-c" transform="translate(354 207) scale(.95)">
+                <ellipse cx="0" cy="-34" rx="22" ry="38" />
+                <ellipse cx="31" cy="-10" rx="22" ry="38" transform="rotate(72)" />
+                <ellipse cx="20" cy="28" rx="22" ry="38" transform="rotate(144)" />
+                <ellipse cx="-20" cy="28" rx="22" ry="38" transform="rotate(216)" />
+                <ellipse cx="-31" cy="-10" rx="22" ry="38" transform="rotate(288)" />
+                <circle cx="0" cy="0" r="18" />
+              </g>
+              <g class="flower flower-d" transform="translate(222 251) scale(.82)">
+                <ellipse cx="0" cy="-34" rx="22" ry="38" />
+                <ellipse cx="31" cy="-10" rx="22" ry="38" transform="rotate(72)" />
+                <ellipse cx="20" cy="28" rx="22" ry="38" transform="rotate(144)" />
+                <ellipse cx="-20" cy="28" rx="22" ry="38" transform="rotate(216)" />
+                <ellipse cx="-31" cy="-10" rx="22" ry="38" transform="rotate(288)" />
+                <circle cx="0" cy="0" r="18" />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="note-strip" aria-label="A short love note">
+        <p>
+          Hindi man perfect ang mundo, bibi, mas gumaganda siya kapag kasama kita.
+        </p>
+      </section>
+
+      <section class="section-shell two-column" id="letters">
+        <div>
+          <span class="section-number">01</span>
+          <h2>Little letters for bibi</h2>
+          <p>
+            Tap a note and the page will write something sweet for bibi. You can
+            edit the words in the code anytime, but these are ready to send.
+          </p>
+        </div>
+        <div class="letter-panel">
+          <p id="loveNote">
+            Bibi, you are my calm place, my favorite smile, and the softest part of
+            every day.
+          </p>
+          <button class="button primary" id="newNoteButton" type="button">
+            New note
+          </button>
+        </div>
+      </section>
+
+      <section class="garden" id="garden">
+        <div class="section-shell">
+          <div class="section-heading">
+            <span class="section-number">02</span>
+            <h2>A garden that opens for bibi</h2>
+          </div>
+          <div class="flower-grid" aria-label="Interactive flower garden">
+            <button class="garden-flower" type="button" data-message="You are beautiful in ways that feel gentle and rare.">
+              <span></span>
+            </button>
+            <button class="garden-flower" type="button" data-message="Your laugh is one of my favorite sounds.">
+              <span></span>
+            </button>
+            <button class="garden-flower" type="button" data-message="I hope this little garden makes you smile today, bibi.">
+              <span></span>
+            </button>
+            <button class="garden-flower" type="button" data-message="Every flower here is secretly saying: I choose you.">
+              <span></span>
+            </button>
+            <button class="garden-flower" type="button" data-message="Thank you for making ordinary moments feel special.">
+              <span></span>
+            </button>
+          </div>
+          <p class="garden-message" id="gardenMessage">
+            Pick a flower to reveal a message.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-shell memories" id="memories">
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <h2>Moments to remember</h2>
+        </div>
+        <div class="memory-list">
+          <article>
+            <span>First</span>
+            <h3>The day everything felt lighter</h3>
+            <p>your first date, first laugh, or first favorite memory together.</p>
+          </article>
+          <article>
+            <span>Always</span>
+            <h3>The way she smiles</h3>
+            <p>A space for the small thing about her that still gets you every time.</p>
+          </article>
+          <article>
+            <span>Soon</span>
+            <h3>The next flower date</h3>
+            <p>Use this as a promise: more dates, more memories, more pink flowers.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="photos" id="photos">
+        <div class="section-shell">
+          <div class="section-heading">
+            <span class="section-number">04</span>
+            <h2>Three favorite photos</h2>
+          </div>
+          <div class="photo-grid" aria-label="Three photo containers">
+            <article class="photo-frame">
+              <div class="photo-placeholder">
+                <span>Photo 1</span>
+              </div>
+              <p>Our first favorite picture</p>
+            </article>
+            <article class="photo-frame">
+              <div class="photo-placeholder">
+                <span>Photo 2</span>
+              </div>
+              <p>The smile I always remember</p>
+            </article>
+            <article class="photo-frame">
+              <div class="photo-placeholder">
+                <span>Photo 3</span>
+              </div>
+              <p>More memories with bibi</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell love-counter" aria-label="Relationship counter since December 30 2025">
+        <div class="counter-copy">
+          <span class="section-number">05</span>
+          <h2>Since December 30, 2025</h2>
+          <p>Counting every day from the moment your story started.</p>
+        </div>
+        <div class="counter-grid" id="loveCounter">
+          <div>
+            <strong data-unit="days">0</strong>
+            <span>Days</span>
+          </div>
+          <div>
+            <strong data-unit="hours">0</strong>
+            <span>Hours</span>
+          </div>
+          <div>
+            <strong data-unit="minutes">0</strong>
+            <span>Minutes</span>
+          </div>
+          <div>
+            <strong data-unit="seconds">0</strong>
+            <span>Seconds</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="surprise section-shell" id="surprise">
+        <div class="surprise-card">
+          <div>
+            <span class="section-number">06</span>
+            <h2>A small surprise</h2>
+            <p>
+              Press the button and the page will bloom for bibi. Simple, sweet,
+              and very pink.
+            </p>
+          </div>
+          <button class="button primary" id="surpriseButton" type="button">
+            Make it bloom
+          </button>
+          <p class="surprise-message" id="surpriseMessage" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made for bibi with love, pink flowers, and a little bit of code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
